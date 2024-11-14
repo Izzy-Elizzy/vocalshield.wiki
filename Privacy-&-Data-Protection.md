@@ -1,3 +1,5 @@
+**Authors:** Durel E. Hairston
+
 VocalShield prioritizes user data security and privacy:
 
 * Local Processing: All audio processing is conducted locally on your device. No data is uploaded or shared.
