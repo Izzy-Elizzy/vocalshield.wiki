@@ -1,4 +1,6 @@
-Welcome to the vocalshield wiki!
+**Author:** Joshua Dowell
+
+Welcome to the VocalShield wiki!
 
 VocalShield Project
 
