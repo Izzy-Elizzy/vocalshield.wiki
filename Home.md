@@ -1,4 +1,4 @@
-**Author:** Joshua Dowell
+**Authors:** Joshua Dowell
 
 Welcome to the VocalShield wiki!
 
