@@ -3,7 +3,7 @@ Author: Darell Styles
 This page will ensure that the system requirements are met.
 
 
-Minimum System Requirements:
+# Minimum System Requirements:
 
 
 Operating System: Windows 10 (64-bit) or later, macOS 10.14 Mojave or later.
@@ -17,7 +17,7 @@ Storage: at least 2 GB of disk space for installation and temporary files.
 Audio Hardware: dedicated sound card and headphones or speakers for audio playback.
 
 
-Recommended System Requirements: 
+# Recommended System Requirements: 
 
 
 Operating System: Windows 11 (64-bit), macOS 12 Monterey or later.
@@ -34,7 +34,7 @@ Audio Hardware: High-quality sound card or audio interface and headphones for au
 Internet Connection is **required ** to download and upload files via the cloud.
 
 
-Other Hardware Requirements:
+# Other Hardware Requirements:
 
 Microphones: Any USB microphone is required for testing microphone quality, condenser microphones are recommended.
 
