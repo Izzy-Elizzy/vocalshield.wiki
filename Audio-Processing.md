@@ -1,6 +1,6 @@
-Audio Processing
-
 Authors: Joshua Dowell
+
+Audio Processing
 
 Introduction
 
