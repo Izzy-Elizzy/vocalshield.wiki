@@ -1,6 +1,6 @@
 **Authors:** Joshua Dowell, Durel E. Hairston
 
-Output File Management
+**Output File Management**
 
 This section provides instructions on how VocalShield handles processed audio files and offers tips for managing the output directory effectively.
 
