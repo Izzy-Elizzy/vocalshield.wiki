@@ -1,4 +1,4 @@
-**Authors:** Izzy Elhaimeur
+**Authors:** Izzy Elhaimeur, Durel Hairston
 
 Here is a list of relevant terms used in the VocalShield project:
 
