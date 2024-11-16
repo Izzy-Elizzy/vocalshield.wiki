@@ -1,4 +1,4 @@
-**Authors:** Izzy Elhaimeur
+**Authors:** Izzy Elhaimeur, Durel Hairston
 
 General Questions
 What is VocalShield?
