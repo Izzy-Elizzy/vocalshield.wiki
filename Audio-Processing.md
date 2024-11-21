@@ -1,8 +1,8 @@
 Authors: Joshua Dowell
 
-Audio Processing
+# Audio Processing
 
-Introduction
+## Introduction
 
 This guide explains how VocalShield automatically processes uploaded audio files to protect users’ voices against cloning. The streamlined design ensures minimal user interaction while delivering robust protection through behind-the-scenes modifications.
 Step-by-Step Instructions
@@ -28,11 +28,11 @@ Step-by-Step Instructions
 	•	Once processing is complete, a download link will appear automatically.
 	•	Click “Download” to save the modified audio file to your device.
 	•	The file will also be stored in the “Processed Audio” folder within the application.
-Streamlined Workflow
+5. Streamlined Workflow
 	•	No manual selection of processing options is required.
 	•	The system uses preset optimal settings for voice protection based on internal testing.
 	•	Users only need to upload their audio files and download the processed output.
-Benefits of Automation
+6. Benefits of Automation
 	•	Ease of Use: No technical knowledge required; the system handles all modifications.
 	•	Consistency: Ensures all audio files are processed using the same tested and proven techniques.
 	•	Speed: Automatic processing reduces the time needed for user input.
