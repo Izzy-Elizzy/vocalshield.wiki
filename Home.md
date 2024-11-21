@@ -25,17 +25,17 @@ Welcome to the VocalShield wiki!
 
 [Table of Contents](https://github.com/Izzy-Elizzy/vocalshield/wiki/Table-of-Contents) - Table of Contents
 
-VocalShield Project
+# VocalShield Project
 
-Introduction
+## Introduction
 
 VocalShield is a solution designed to combat unauthorized voice cloning and protect the authenticity of digital voices. With the rapid advancement of AI-powered voice cloning technologies, content creators, public speakers, and everyday users face increasing risks of voice identity theft. VocalShield provides a platform to prevent voice cloning and protect voice data through effective audio modification techniques.
 
-Purpose
+## Purpose
 
 The purpose of VocalShield is to empower users to safeguard their voice identity by applying subtle, non-disruptive audio distortions that prevent AI models from accurately cloning their voices. By offering customizable audio modifications, VocalShield ensures that the integrity of the original voice is preserved for human listeners while hindering cloning attempts by AI systems.
 
-Main Features
+## Main Features
 	•	Real-Time Audio Modification: VocalShield provides real-time audio processing capabilities, allowing users to apply pitch shifting, noise shaping, and time-stretching effects to their voices in real-time or to pre-recorded audio files.
 	•	Customizable Distortion Levels: Users can adjust the intensity of various audio effects to achieve a balance between realistic sound quality and protection against cloning.
 	•	Voice Diversity Testing: VocalShield supports testing across diverse voice samples, ensuring the solution is effective for various demographics, including different accents, ages, and genders.
