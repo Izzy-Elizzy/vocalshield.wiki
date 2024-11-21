@@ -4,7 +4,7 @@ Author: Iizalaarab Elhaimeur
 
 [Audio Processing](https://github.com/Izzy-Elizzy/vocalshield/wiki/Audio-Processing) - Step-by-step guide on how VocalShield processes audio files.
 
-[Frequently Asked Questions (FAQ)](Frequently Asked Questions (FAQ)) - Answers to common questions about VocalShield.
+[Frequently Asked Questions (FAQ)](https://github.com/Izzy-Elizzy/vocalshield/wiki/Frequently-Asked-Questions-(FAQ)) - Answers to common questions about VocalShield.
 
 [Glossary & Definitions](Glossary & Definitions) - Explanation of key terms related to VocalShield and voice cloning.
 
