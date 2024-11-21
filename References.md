@@ -1,8 +1,8 @@
 **Authors:** Joshua Dowell
 
-References
+# References
 
-Burgess, M. (2022, June 1). Voice Recognition Privacy & Speech Changer. Wired. Retrieved from https://www.wired.com/story/voice-recognition-privacy-speech-changer/
+* Burgess, M. (2022, June 1). Voice Recognition Privacy & Speech Changer. Wired. Retrieved from https://www.wired.com/story/voice-recognition-privacy-speech-changer/
 
 Voice Privacy Challenge. (2022). 2022 Results of the Voice Privacy Challenge. Retrieved from https://www.voiceprivacychallenge.org/results-2022/#results-2022
 
