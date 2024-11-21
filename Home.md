@@ -37,12 +37,12 @@ The purpose of VocalShield is to empower users to safeguard their voice identity
 
 ## Main Features
 
-•	Real-Time Audio Modification: VocalShield provides real-time audio processing capabilities, allowing users to apply pitch shifting, noise shaping, and time-stretching effects to their voices in real-time or to pre-recorded audio files.
+•	**Real-Time Audio Modification**: VocalShield provides real-time audio processing capabilities, allowing users to apply pitch shifting, noise shaping, and time-stretching effects to their voices in real-time or to pre-recorded audio files.
 
-•	Customizable Distortion Levels: Users can adjust the intensity of various audio effects to achieve a balance between realistic sound quality and protection against cloning.
+•	**Customizable Distortion Levels**: Users can adjust the intensity of various audio effects to achieve a balance between realistic sound quality and protection against cloning.
 
-•	Voice Diversity Testing: VocalShield supports testing across diverse voice samples, ensuring the solution is effective for various demographics, including different accents, ages, and genders.
+•	**Voice Diversity Testing**: VocalShield supports testing across diverse voice samples, ensuring the solution is effective for various demographics, including different accents, ages, and genders.
 
-•	Voice Cloning Resistance Testing: With built-in access to AI voice cloning tools, VocalShield enables users to test the effectiveness of audio modifications against cloning attempts, providing transparency and assurance in its protective capabilities.
+•	**Voice Cloning Resistance Testing**: With built-in access to AI voice cloning tools, VocalShield enables users to test the effectiveness of audio modifications against cloning attempts, providing transparency and assurance in its protective capabilities.
 
-•	Comprehensive User Manual and Documentation: VocalShield includes a detailed user manual and documentation, guiding users through all available features, including setup, customization options, and testing processes.
+•	**Comprehensive User Manual and Documentation**: VocalShield includes a detailed user manual and documentation, guiding users through all available features, including setup, customization options, and testing processes.
