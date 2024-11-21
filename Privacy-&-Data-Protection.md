@@ -1,6 +1,6 @@
 **Authors:** Durel E. Hairston
 
-User Data Security and Privacy:
+# User Data Security and Privacy:
 
 **Local Processing**: All audio processing is conducted locally on your device. No data is uploaded or shared.
 
