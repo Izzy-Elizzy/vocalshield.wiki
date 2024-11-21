@@ -1,3 +1,5 @@
+Author: Iizalaarab Elhaimeur
+
 [Home]() - Introduction to the VocalShield project, its purpose, and main features.
 
 [Audio Processing](Audio Processing) - Step-by-step guide on how VocalShield processes audio files.
