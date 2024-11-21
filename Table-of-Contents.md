@@ -6,7 +6,7 @@ Author: Iizalaarab Elhaimeur
 
 [Frequently Asked Questions (FAQ)](https://github.com/Izzy-Elizzy/vocalshield/wiki/Frequently-Asked-Questions-(FAQ)) - Answers to common questions about VocalShield.
 
-[Glossary & Definitions](Glossary & Definitions) - Explanation of key terms related to VocalShield and voice cloning.
+[Glossary & Definitions](https://github.com/Izzy-Elizzy/vocalshield/wiki/Glossary-&-Definitions) - Explanation of key terms related to VocalShield and voice cloning.
 
 [Output File Management](Output File Management) - Instructions on managing processed audio files and the output directory.
 
