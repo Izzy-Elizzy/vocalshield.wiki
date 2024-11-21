@@ -1,6 +1,19 @@
-**Authors:** Joshua Dowell
+**Authors:** Joshua Dowell & Iizalaarab Elhaimeur
 
 Welcome to the VocalShield wiki!
+
+
+[Home](https://github.com/Izzy-Elizzy/vocalshield/wiki) - Home
+[Audio Processing](https://github.com/Izzy-Elizzy/vocalshield/wiki/Audio-Processing) - Audio Processing
+[Frequently Asked Questions (FAQ)](https://github.com/Izzy-Elizzy/vocalshield/wiki/Frequently-Asked-Questions-(FAQ)) - Frequently Asked Questions (FAQ)
+[Glossary & Definitions](https://github.com/Izzy-Elizzy/vocalshield/wiki/Glossary-&-Definitions) - Glossary & Definitions
+[Output File Management](https://github.com/Izzy-Elizzy/vocalshield/wiki/Output-File-Management) - Output File Management
+[Privacy & Data Protection](https://github.com/Izzy-Elizzy/vocalshield/wiki/Privacy-&-Data-Protection) - Privacy & Data Protection
+[References](https://github.com/Izzy-Elizzy/vocalshield/wiki/References) - References
+[System Requirements](https://github.com/Izzy-Elizzy/vocalshield/wiki/System-Requirements) - System Requirements
+[Troubleshooting & Support](https://github.com/Izzy-Elizzy/vocalshield/wiki/Troubleshooting-&-Support) - Troubleshooting & Support
+[Voice Diversity & Effectiveness Testing](https://github.com/Izzy-Elizzy/vocalshield/wiki/Voice-Diversity-&-Effectiveness-Testing) - Voice Diversity & Effectiveness Testing
+[Table of Contents](https://github.com/Izzy-Elizzy/vocalshield/wiki/Table-of-Contents) - Table of Contents
 
 VocalShield Project
 
