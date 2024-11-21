@@ -36,8 +36,13 @@ VocalShield is a solution designed to combat unauthorized voice cloning and prot
 The purpose of VocalShield is to empower users to safeguard their voice identity by applying subtle, non-disruptive audio distortions that prevent AI models from accurately cloning their voices. By offering customizable audio modifications, VocalShield ensures that the integrity of the original voice is preserved for human listeners while hindering cloning attempts by AI systems.
 
 ## Main Features
-	•	Real-Time Audio Modification: VocalShield provides real-time audio processing capabilities, allowing users to apply pitch shifting, noise shaping, and time-stretching effects to their voices in real-time or to pre-recorded audio files.
-	•	Customizable Distortion Levels: Users can adjust the intensity of various audio effects to achieve a balance between realistic sound quality and protection against cloning.
-	•	Voice Diversity Testing: VocalShield supports testing across diverse voice samples, ensuring the solution is effective for various demographics, including different accents, ages, and genders.
-	•	Voice Cloning Resistance Testing: With built-in access to AI voice cloning tools, VocalShield enables users to test the effectiveness of audio modifications against cloning attempts, providing transparency and assurance in its protective capabilities.
-	•	Comprehensive User Manual and Documentation: VocalShield includes a detailed user manual and documentation, guiding users through all available features, including setup, customization options, and testing processes.
+
+•	Real-Time Audio Modification: VocalShield provides real-time audio processing capabilities, allowing users to apply pitch shifting, noise shaping, and time-stretching effects to their voices in real-time or to pre-recorded audio files.
+
+•	Customizable Distortion Levels: Users can adjust the intensity of various audio effects to achieve a balance between realistic sound quality and protection against cloning.
+
+•	Voice Diversity Testing: VocalShield supports testing across diverse voice samples, ensuring the solution is effective for various demographics, including different accents, ages, and genders.
+
+•	Voice Cloning Resistance Testing: With built-in access to AI voice cloning tools, VocalShield enables users to test the effectiveness of audio modifications against cloning attempts, providing transparency and assurance in its protective capabilities.
+
+•	Comprehensive User Manual and Documentation: VocalShield includes a detailed user manual and documentation, guiding users through all available features, including setup, customization options, and testing processes.
