@@ -1,4 +1,4 @@
-Authors: Joshua Dowell
+Authors: Joshua Dowell & Iizalaarab Elhaimeur
 
 # Audio Processing
 
