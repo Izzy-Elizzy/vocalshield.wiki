@@ -2,7 +2,7 @@
 
 # General Questions
 
-## * What is VocalShield?
+## What is VocalShield?
 VocalShield is a tool designed to protect voice data by applying non-disruptive audio modifications that prevent AI from cloning the voice.
 
 ## Who is this tool for?
