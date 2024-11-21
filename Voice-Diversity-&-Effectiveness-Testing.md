@@ -12,13 +12,13 @@ VocalShield automatically tests its effectiveness by running modified audio samp
 
 ## Process
 
-1.	Sample Collection: VocalShield includes pre-collected audio samples from multiple demographic groups. These samples represent a wide variety of voice types and characteristics.
+1.	**Sample Collection**: VocalShield includes pre-collected audio samples from multiple demographic groups. These samples represent a wide variety of voice types and characteristics.
 
-2.	Automated Testing: Each audio sample undergoes VocalShield’s modification processes, including pitch shifting, noise shaping, and time-stretching. The modified audio files are then tested against known AI voice cloning models to assess if the modifications prevent cloning.
+2.	**Automated Testing**: Each audio sample undergoes VocalShield’s modification processes, including pitch shifting, noise shaping, and time-stretching. The modified audio files are then tested against known AI voice cloning models to assess if the modifications prevent cloning.
 
-3.	Effectiveness Evaluation: The system evaluates each test result based on whether the AI cloning tool could successfully mimic the voice. Success rates, based on different voice characteristics, are recorded and analyzed to determine which distortions are most effective.
+3.	**Effectiveness Evaluation**: The system evaluates each test result based on whether the AI cloning tool could successfully mimic the voice. Success rates, based on different voice characteristics, are recorded and analyzed to determine which distortions are most effective.
 
-4.	Reporting: VocalShield generates a report showing how each modification technique performed across diverse voice types, highlighting areas where protection might need enhancement.
+4.	**Reporting**: VocalShield generates a report showing how each modification technique performed across diverse voice types, highlighting areas where protection might need enhancement.
 
 
 ## Benefits
