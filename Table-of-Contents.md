@@ -8,16 +8,16 @@ Author: Iizalaarab Elhaimeur
 
 [Glossary & Definitions](https://github.com/Izzy-Elizzy/vocalshield/wiki/Glossary-&-Definitions) - Explanation of key terms related to VocalShield and voice cloning.
 
-[Output File Management](Output File Management) - Instructions on managing processed audio files and the output directory.
+[Output File Management](https://github.com/Izzy-Elizzy/vocalshield/wiki/Output-File-Management) - Instructions on managing processed audio files and the output directory.
 
-[Privacy & Data Protection](Privacy & Data Protection) - VocalShield's commitment to user privacy and data security.
+[Privacy & Data Protection](https://github.com/Izzy-Elizzy/vocalshield/wiki/Privacy-&-Data-Protection) - VocalShield's commitment to user privacy and data security.
 
-[References]() - External resources and articles related to voice cloning and privacy.
+[References](https://github.com/Izzy-Elizzy/vocalshield/wiki/References) - External resources and articles related to voice cloning and privacy.
 
-[System Requirements](System Requirements) - Minimum and recommended system specifications for running VocalShield.
+[System Requirements](https://github.com/Izzy-Elizzy/vocalshield/wiki/System-Requirements) - Minimum and recommended system specifications for running VocalShield.
 
-[Troubleshooting & Support](Troubleshooting & Support) - Common issues and solutions for using VocalShield.
+[Troubleshooting & Support](https://github.com/Izzy-Elizzy/vocalshield/wiki/Troubleshooting-&-Support) - Common issues and solutions for using VocalShield.
 
-[Voice Diversity & Effectiveness Testing](Voice Diversity & Effectiveness Testing) - Explanation of how VocalShield tests its effectiveness across diverse voice samples.
+[Voice Diversity & Effectiveness Testing](https://github.com/Izzy-Elizzy/vocalshield/wiki/Voice-Diversity-&-Effectiveness-Testing) - Explanation of how VocalShield tests its effectiveness across diverse voice samples.
 
-[Table of Contents](Table of Contents) - This page.
+[Table of Contents](https://github.com/Izzy-Elizzy/vocalshield/wiki/Table-of-Contents) - This page.
