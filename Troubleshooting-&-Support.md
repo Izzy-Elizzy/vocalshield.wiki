@@ -4,7 +4,7 @@
 
 * Error: "File not found"
 
-** Ensure the correct path to the input file is specified with the --input parameter.
+Ensure the correct path to the input file is specified with the --input parameter.
 Verify the file name and extension (e.g., .wav).
 
 * Error: "Unsupported audio format"
